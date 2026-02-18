@@ -66,7 +66,6 @@ MIT License - Free for educational and commercial use.
 
 **Marcio da Costa Oliveira**
 - LinkedIn: [linkedin.com/in/marcio-costa-oliveira](https://linkedin.com/in/marcio-costa-oliveira)
-- Lattes: [lattes.cnpq.br/5437013943315730](http://lattes.cnpq.br/5437013943315730)
 
 ---
 
